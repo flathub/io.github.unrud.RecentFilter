@@ -17,8 +17,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Unrud/recent-filter
-        tag: v0.1.11
-        commit: a748c780d56016f6d937f1b22a6c1093536fc84a
+        tag: v0.1.12
+        commit: c78d38a2da5d48354e5fd486bc69291d7716b3b5
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Unrud/recent-filter/releases/latest
